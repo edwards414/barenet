@@ -618,13 +618,9 @@ impl Client {
                     }
                 }
             }
-            match found {
-                Some(mut connection) => {
-                    if connection.opened.reader.still_idle() {
-                        return Some(connection);
-                    }
-                }
-                None => return None,
+            let mut connection = found?;
+            if connection.opened.reader.still_idle() {
+                return Some(connection);
             }
         }
     }
