@@ -16,7 +16,10 @@ no dependencies, no `unsafe`, no async runtime.
 It exists for toolchains that have no package manager or can't build the usual crates, such as
 [Rattle](https://github.com/anthropics/rattle)'s Rust dialect.
 
-Rattle status: **not compiled there yet.** Today it is tested with rustc only.
+Rattle status: the same source compiles unchanged with Rattle's bootstrap compiler (commit `3237c14`), as an
+**unproved** build, and its TLS, HTTP and WebSocket clients worked there against a mock server. Such a build has no
+safety guarantees, and without Rattle's optimizer it is far slower than rustc's. The unit tests have only been run
+with rustc, which is what we recommend.
 
 ## What is in it
 

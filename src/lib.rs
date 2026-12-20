@@ -1,7 +1,7 @@
 //! 只靠 std 的 TLS 1.3、HTTP/1.1、WebSocket 與 JSON。
 //!
-//! 目標是同一份原始碼也能用 Rattle 的 Rust 方言編（還沒驗證），所以刻意不用
-//! 外部套件、unsafe 與 async。密碼學沒有經過稽核，不要拿來保護真正重要的東西。
+//! 同一份原始碼可以用 rustc 編，也可以用 Rattle 的 Rust 方言編（不證明模式），所以
+//! 刻意不用外部套件、unsafe 與 async。密碼學沒有經過稽核，不要拿來保護真正重要的東西。
 
 pub mod cancel;
 pub mod crypto;
